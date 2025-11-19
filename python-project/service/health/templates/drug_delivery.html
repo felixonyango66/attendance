@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Drug Delivery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f9f9f9;
+        }
+        .header {
+            background: linear-gradient(to right, #28a745, #20c997);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+        }
+        .card:hover {
+            transform: scale(1.03);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Order Medicines Online</h1>
+        <p>Fast, secure, and convenient doorstep delivery</p>
+    </div>
+
+    <div class="container py-5">
+        <h3 class="mb-4 text-center">Browse Categories</h3>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Cold & Flu</h5>
+                        <p class="card-text">Cough syrups, lozenges, and decongestants</p>
+                        <a href="{% url 'payment' %}" class="btn btn-outline-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Pain Relief</h5>
+                        <p class="card-text">Tablets, sprays, and gels</p>
+                        <a href="{% url 'payment' %}" class="btn btn-outline-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Chronic Care</h5>
+                        <p class="card-text">Diabetes, BP, and thyroid medication</p>
+                        <a href="{% url 'payment' %}"  class="btn btn-outline-success">Order Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5 text-center">
+            <h4>How It Works</h4>
+            <ol class="list-group list-group-numbered list-group-flush">
+                <li class="list-group-item">Search or upload prescription</li>
+                <li class="list-group-item">Confirm your address and phone</li>
+                <li class="list-group-item">Get medicines delivered within 24 hours</li>
+            </ol>
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="{% url 'home' %}" class="btn btn-secondary">Back to Home</a>
+        </div>
+    </div>
+
+</body>
+</html>
